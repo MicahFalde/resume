@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Micah Falde · Security Operations Engineer & Builder</title>
+  <meta name="description" content="Micah Falde, a security operations engineer who builds. Five-plus years standing up security programs, automating operations, and shipping real products, from detection engineering to full-stack apps." />
+  <meta name="color-scheme" content="light dark" />
+  <meta property="og:title" content="Micah Falde · Security Operations Engineer & Builder" />
+  <meta property="og:description" content="A defender who builds. Security operations, data, and a portfolio of shipped products." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d9488'/><text x='50' y='70' font-size='62' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'>M</text></svg>" />
+  <!-- set theme before paint to avoid flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to work</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand"><span class="dot"></span>Micah&nbsp;Falde</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#archive">Archive</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Get in touch</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap">
+        <span class="hero-available reveal"><span class="pulse"></span>Security Operations Engineer at Coterie Insurance</span>
+        <h1 class="reveal d1">A defender who <span class="grad">builds</span>.</h1>
+        <p class="hero-tagline reveal d2">
+          I'm <strong>Micah Falde</strong>, an operations-minded technologist with 5+ years standing up
+          security programs from the ground up. I engineer detections, automate the manual work that slows
+          teams down, translate technical work into decisions leadership can act on, and ship real products
+          on the side. I build because <strong>hands-on building makes me a sharper defender</strong>.
+        </p>
+        <div class="hero-actions reveal d3">
+          <a href="#work" class="btn btn-primary">View selected work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+
+        <div class="stats reveal d3" id="stats">
+          <div class="stat"><div class="num" data-count="5" data-suffix="+">0</div><div class="label">years in security</div></div>
+          <div class="stat"><div class="num" data-count="15" data-suffix="+">0</div><div class="label">industry certifications</div></div>
+          <div class="stat"><div class="num" data-count="1195">0</div><div class="label">cases resolved in a year, #1 by volume</div></div>
+          <div class="stat"><div class="num" data-count="15" data-suffix="+">0</div><div class="label">products built</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED WORK ============ -->
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-kicker">Selected work</span>
+          <h2 class="section-title">Things I've designed, shipped, and maintained</h2>
+          <p class="section-intro">A mix of security engineering, data analysis, and product builds. Each one
+            is real, version-controlled, and taken end to end, from architecture to deployment.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- FEATURED 1: SalonSync / ChairSync -->
+          <article class="card featured reveal">
+            <div class="body">
+              <div class="card-head">
+                <div>
+                  <span class="card-domain">SaaS · Flagship</span>
+                  <h3>SalonSync</h3>
+                  <a class="live-link" href="https://salon-sync.co/" target="_blank" rel="noopener"><span class="ldot"></span>salon-sync.co</a>
+                </div>
+              </div>
+              <p class="one-liner">A commission-aware, booth-rental-aware salon management platform that runs on
+                iPhone, Android, and web. Built for my wife's business, it handles scheduling, payments, client
+                management, and stylist tools, rebuilt from a web MVP into a 9-phase production app.</p>
+              <div class="metrics">
+                <span class="metric"><b>124K</b> lines</span>
+                <span class="metric"><b>412</b> source files</span>
+                <span class="metric"><b>39</b> Cloud Functions</span>
+                <span class="metric"><b>189</b> test files</span>
+              </div>
+              <div class="tech">
+                <span>Flutter</span><span>Riverpod</span><span>Firebase</span><span>Cloud Functions</span>
+                <span>Stripe Connect</span><span>Twilio SMS</span><span>Google Calendar</span>
+              </div>
+              <div class="card-links">
+                <span class="card-foot">Commission engine · card-on-file · public booking · waitlist · two-way SMS · multi-role dashboards</span>
+              </div>
+            </div>
+            <div class="card-visual" aria-hidden="true">
+              <div class="preview">
+                <div class="bar"><i></i><i></i><i></i></div>
+                <div class="ln"><span class="c">// commission split: stylist + booth rent</span></div>
+                <div class="ln"><span class="k">final</span> payout = service.cents</div>
+                <div class="ln">  .<span class="k">commission</span>(rate: <span class="s">0.45</span>)</div>
+                <div class="ln">  .<span class="k">minusBoothRent</span>(weekly);</div>
+                <div class="ln">&nbsp;</div>
+                <div class="ln"><span class="c">// text-to-pay via Stripe + Twilio</span></div>
+                <div class="ln"><span class="k">await</span> checkout.sendSmsLink(client);</div>
+                <div class="ln"><span class="c">→ runs on iOS, Android, and web</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- FEATURED 2: Detection Engineering -->
+          <article class="card featured reveal">
+            <div class="body">
+              <div class="card-head">
+                <div>
+                  <span class="card-domain sec">Security · Detection Engineering</span>
+                  <h3>Detection Engineering Library</h3>
+                </div>
+              </div>
+              <p class="one-liner">A production detection-engineering repo: 36 KQL rules for Microsoft Sentinel
+                and Azure Data Explorer targeting data exfiltration, C2 beaconing, and cloud-account misuse,
+                each with templates, risk scoring, and CI validation.</p>
+              <div class="metrics">
+                <span class="metric"><b>36</b> KQL rules</span>
+                <span class="metric"><b>16</b> categories</span>
+                <span class="metric"><b>87</b> tables cataloged</span>
+                <span class="metric"><b>CI</b> linted</span>
+              </div>
+              <div class="tech">
+                <span>KQL</span><span>Microsoft Sentinel</span><span>Azure Data Explorer</span>
+                <span>GitHub Actions</span><span>MITRE ATT&CK</span><span>Logic Apps · DCR</span>
+              </div>
+              <div class="card-links">
+                <span class="card-foot">DNS tunneling · cloud exfil (Dropbox, Drive, OneDrive, FTP, azcopy) · suspicious TLDs · M365 external sharing</span>
+              </div>
+            </div>
+            <div class="card-visual" aria-hidden="true">
+              <div class="preview">
+                <div class="bar"><i></i><i></i><i></i></div>
+                <div class="ln"><span class="c">// T1048: exfil over alt protocol</span></div>
+                <div class="ln">NetworkTraffic</div>
+                <div class="ln">| <span class="k">where</span> dst <span class="k">in</span> (cloudStorageIPs)</div>
+                <div class="ln">| <span class="k">summarize</span> bytes=<span class="k">sum</span>(sent)</div>
+                <div class="ln">  <span class="k">by</span> user, app, bin(ts, <span class="s">1h</span>)</div>
+                <div class="ln">| <span class="k">where</span> bytes &gt; threshold</div>
+                <div class="ln"><span class="c">→ risk score + Sentinel caller</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Rally -->
+          <article class="card reveal">
+            <div class="body">
+              <div class="card-head">
+                <div>
+                  <span class="card-domain civic">Civic Tech · Platform</span>
+                  <h3>Rally</h3>
+                </div>
+              </div>
+              <p class="one-liner">A proof-of-concept voter-data platform for low-budget campaigns. Lower-budget
+                races struggle to manage voter files across managers, staff, and volunteers in a shared
+                spreadsheet, so I built a real system for it, tested on voter data from my own county.</p>
+              <div class="metrics">
+                <span class="metric"><b>244K</b> voter file tested</span>
+                <span class="metric">50-state adapters</span>
+                <span class="metric">PostGIS</span>
+              </div>
+              <div class="tech">
+                <span>FastAPI</span><span>SQLAlchemy 2</span><span>PostgreSQL + PostGIS</span><span>React</span><span>Flutter</span><span>Geocodio</span>
+              </div>
+              <div class="card-links">
+                <span class="card-foot">Contact-to-voter matching · turf management · append-only canvass tracking · survey builder</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Church Plant Analysis -->
+          <article class="card reveal">
+            <div class="body">
+              <div class="card-head">
+                <div>
+                  <span class="card-domain civic">Data Analysis · Geospatial</span>
+                  <h3>Church Plant Location Analysis</h3>
+                  <a class="live-link" href="https://micahfalde.github.io/fbcj-church-plant/" target="_blank" rel="noopener"><span class="ldot"></span>view the analysis</a>
+                </div>
+              </div>
+              <p class="one-liner">Tasked by my church to recommend a site for a new church plant. I mapped
+                members' home addresses against drive-time ranges to candidate locations, showing who would
+                likely attend each option, delivered as an interactive analysis.</p>
+              <div class="metrics">
+                <span class="metric">drive-time isochrones</span>
+                <span class="metric">membership dataset</span>
+                <span class="metric">interactive maps</span>
+              </div>
+              <div class="tech">
+                <span>Geospatial analysis</span><span>Drive-time mapping</span><span>Data viz</span><span>GitHub Pages</span>
+              </div>
+              <div class="card-links">
+                <span class="card-foot">Address geocoding · isochrone modeling · attendance projection by location</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- The Felt -->
+          <article class="card reveal">
+            <div class="body">
+              <div class="card-head">
+                <div>
+                  <span class="card-domain">PWA · Product</span>
+                  <h3>The Felt</h3>
+                </div>
+              </div>
+              <p class="one-liner">A mobile-first poker trainer with 6+ game-theory modes and a frozen,
+                property-tested poker engine, the kind of eval rigor that separates production work from a
+                demo. Built and verified overnight.</p>
+              <div class="metrics">
+                <span class="metric"><b>182</b> test cases</span>
+                <span class="metric"><b>8.4K</b> lines</span>
+                <span class="metric"><b>0</b> <code>any</code> types</span>
+              </div>
+              <div class="tech">
+                <span>React 19</span><span>TypeScript</span><span>Vite</span><span>Zustand</span><span>Vitest</span><span>Capacitor</span>
+              </div>
+              <div class="card-links">
+                <span class="card-foot">Pure UI-free engine · spaced-repetition review · property-based soak tests · iOS PWA</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ClaudSecurity -->
+          <article class="card reveal">
+            <div class="body">
+              <div class="card-head">
+                <div>
+                  <span class="card-domain sec">Security · Framework</span>
+                  <h3>ClaudSecurity</h3>
+                </div>
+              </div>
+              <p class="one-liner">A self-improving security-operations framework on a four-layer
+                Directive, Orchestration, Execution, Memory architecture, with a bidirectional incident
+                response and detection feedback loop.</p>
+              <div class="metrics">
+                <span class="metric"><b>8</b> subagents</span>
+                <span class="metric"><b>38</b> proven queries</span>
+                <span class="metric"><b>4.9K</b> seed-query lines</span>
+              </div>
+              <div class="tech">
+                <span>KQL</span><span>Python</span><span>Claude Code</span><span>Microsoft Sentinel</span><span>Defender XDR</span>
+              </div>
+              <div class="card-links">
+                <span class="card-foot">Persistent memory layer · IOC index · MITRE coverage mapping · audit-ready git trail</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-kicker">About</span>
+          <h2 class="section-title">The through-line</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-body reveal">
+            <p>I'm an <strong>operations-minded technologist</strong> with 5+ years building systems and
+              processes from the ground up. I've been the early hire who stands up the security function and
+              writes the playbook, the subject-matter expert teams rely on, and the person who turns technical
+              jargon into a plan leadership can act on. Today I'm a <strong>Security Operations Engineer at
+              Coterie Insurance</strong>, a cloud-first fintech.</p>
+            <p>My work runs from detection engineering and threat hunting to executive reporting and
+              automating away the manual work that slows teams down. Across roles in fintech, education, and
+              healthcare, I've cut alert noise by over 50%, driven patch compliance from under 40% to over
+              80% in days, and resolved more cases than anyone on the queue in a single year.</p>
+            <p>Off the clock, I build. A salon platform live on iPhone, Android, and web. A voter-data tool
+              for low-budget campaigns. A drive-time analysis that helped my church choose where to plant.
+              I ship them with the same discipline I bring to security: <strong>architecture first,
+              verification always, and metrics over vibes.</strong> I'm an <strong>AI-native engineer</strong>
+              who directs LLM agents to scaffold, implement, and test, while I own the architecture, the
+              review, and the judgment calls that AI can't make. Building production software is exactly what
+              makes me a sharper defender.</p>
+          </div>
+          <aside class="about-aside reveal d1">
+            <div class="aside-card">
+              <h4>How I work</h4>
+              <ul>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Question the requirement before writing the code</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Verify with tests and evals, not assertions</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Automate the manual work that slows teams down</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Translate technical work for non-technical leaders</li>
+              </ul>
+            </div>
+            <div class="aside-card">
+              <h4>Recognition</h4>
+              <ul>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Top 1% of users on TryHackMe</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>#1 by case volume resolved in a year</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>15+ industry certifications</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-kicker">Capabilities</span>
+          <h2 class="section-title">What I work with</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-col reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V5l-8-3z"/></svg></div>
+            <h3>Security & Operations</h3>
+            <p>Detection engineering, incident response, and threat hunting across fintech, education, and healthcare.</p>
+            <div class="chips">
+              <span class="chip">Microsoft Sentinel</span><span class="chip">KQL</span><span class="chip">Defender XDR</span>
+              <span class="chip">MDE / MDI / MDO</span><span class="chip">Azure Data Explorer</span><span class="chip">Intune</span>
+              <span class="chip">Orca CSPM</span><span class="chip">ZeroFox</span><span class="chip">Recorded Future</span>
+              <span class="chip">MITRE ATT&CK</span><span class="chip">Incident Response</span><span class="chip">Threat Hunting</span>
+              <span class="chip">Brand &amp; Dark-Web Monitoring</span><span class="chip">NIST 800-53</span>
+            </div>
+          </div>
+          <div class="skill-col reveal d1">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></div>
+            <h3>Engineering & Data</h3>
+            <p>Full-stack across mobile, web, and cloud, plus the data and reporting work leadership runs on.</p>
+            <div class="chips">
+              <span class="chip">Flutter / Dart</span><span class="chip">React</span><span class="chip">TypeScript</span>
+              <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PowerShell</span>
+              <span class="chip">Azure</span><span class="chip">Firebase</span><span class="chip">Supabase</span>
+              <span class="chip">PostgreSQL / PostGIS</span><span class="chip">Power BI</span><span class="chip">Stripe</span>
+              <span class="chip">Geospatial / mapping</span><span class="chip">Data viz</span>
+            </div>
+          </div>
+          <div class="skill-col reveal d2">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+            <h3>AI & Automation</h3>
+            <p>Directing agents to build, test, and verify, with engineering judgment on top.</p>
+            <div class="chips">
+              <span class="chip">Claude Code</span><span class="chip">Agent orchestration</span><span class="chip">LLM workflow automation</span>
+              <span class="chip">Eval / verification harnesses</span><span class="chip">Structured prompting</span>
+              <span class="chip">Anthropic API</span><span class="chip">OpenAI API</span>
+              <span class="chip">Process automation</span><span class="chip">Scripting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-kicker">Experience</span>
+          <h2 class="section-title">Where I do the work</h2>
+        </div>
+        <div class="exp reveal">
+          <div class="exp-item">
+            <div class="role">Security Operations Engineer <span class="org">· Coterie Insurance (fintech)</span></div>
+            <div class="when">May 2022 to Present · early hire, building the SOC from scratch</div>
+            <ul>
+              <li>Early employee who helped stand up the security operations function for a cloud-first fintech as the company scaled, owning detection, response, and reporting.</li>
+              <li>Built and tuned detections in Microsoft Sentinel, matured a recurring threat-hunting program, and led cloud security posture management that cut alert noise by over 50%.</li>
+              <li>Built an executive reporting solution in Power BI, turning raw operational data into dashboards leadership uses to make decisions, and delivered regular threat briefings.</li>
+              <li>Ran brand and reputation monitoring across the open and dark web with ZeroFox and Recorded Future, and partnered on application, Kubernetes, and vulnerability-management security.</li>
+            </ul>
+          </div>
+          <div class="exp-item">
+            <div class="role">Independent Technology Consultant <span class="org">· WeWatch</span></div>
+            <div class="when">May 2020 to Present · multi-year client retainers</div>
+            <ul>
+              <li>For a 15,000-person health system, designed and launched an automated data pipeline end to end, pulling many separate systems into one place for real-time monitoring, and managed its SIEM.</li>
+              <li>Resolved <strong>1,195 cases in a single year</strong> while running a daily 24/7 operations queue, ranking #1 in quantity of cases resolved.</li>
+              <li>For an aviation startup interfacing with FAA systems, architected and deployed secure, NIST 800-53 compliant cloud infrastructure from the ground up, automating the buildout with scripts.</li>
+              <li>Designed HIPAA-compliant cloud backup and recovery, and served as a subject-matter expert and mentor, training analysts and writing the playbooks teams run on.</li>
+            </ul>
+          </div>
+          <div class="exp-item">
+            <div class="role">Sr. Information Security Analyst <span class="org">· Pensacola Christian College</span></div>
+            <div class="when">Feb 2021 to May 2022</div>
+            <ul>
+              <li>Senior administrator for the Microsoft 365 and Azure security stack (Defender XDR, Sentinel, Intune), leading incident response across a hybrid cloud environment.</li>
+              <li>Drove software-update compliance from under 40% to over 80% within days of each monthly cycle through an automated third-party patching deployment.</li>
+              <li>Led, mentored, and trained junior analysts, and led cross-team system-hardening and architecture changes while handling escalated, high-stakes incidents.</li>
+            </ul>
+          </div>
+          <div class="exp-item">
+            <div class="role">Software Development Intern <span class="org">· O'Reilly Auto Parts</span></div>
+            <div class="when">Jan 2019 to Mar 2019</div>
+            <ul>
+              <li>Front-end and back-end web development (HTML, CSS, Java) on a team of experienced developers, debugging, building, and testing software.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & CERTIFICATIONS ============ -->
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-kicker">Credentials</span>
+          <h2 class="section-title">Education & certifications</h2>
+        </div>
+        <div class="edu-grid">
+          <div class="panel reveal">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>
+              Education
+            </h3>
+            <div class="degree">
+              <div class="d-name">M.S., Cybersecurity & Information Assurance</div>
+              <div class="d-school">Western Governors University</div>
+              <div class="d-year">2021</div>
+            </div>
+            <div class="degree">
+              <div class="d-name">B.S., Cybersecurity & Information Assurance</div>
+              <div class="d-school">Western Governors University</div>
+              <div class="d-year">2020</div>
+            </div>
+          </div>
+          <div class="panel reveal d1">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>
+              Certifications
+            </h3>
+            <p class="cert-note">15+ industry certifications across security operations, defense, and IT.</p>
+            <div class="cert-grid">
+              <span class="cert"><span class="vendor">CompTIA</span> Security+</span>
+              <span class="cert"><span class="vendor">CompTIA</span> Network+</span>
+              <span class="cert"><span class="vendor">CompTIA</span> A+</span>
+              <span class="cert"><span class="vendor">CompTIA</span> Project+</span>
+              <span class="cert"><span class="vendor">Microsoft</span> SC-200</span>
+              <span class="cert"><span class="vendor">Microsoft</span> SC-900</span>
+              <span class="cert"><span class="vendor">ISC2</span> SSCP</span>
+              <span class="cert"><span class="vendor">EC-Council</span> CEH</span>
+              <span class="cert"><span class="vendor">EC-Council</span> ECIH</span>
+              <span class="cert"><span class="vendor">ITIL</span> v4</span>
+              <span class="cert"><span class="vendor">CIW</span> Web Security Associate</span>
+              <span class="cert"><span class="vendor">CIW</span> Site Development Associate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ARCHIVE ============ -->
+    <section id="archive">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-kicker">Archive</span>
+          <h2 class="section-title">More things I've built</h2>
+          <p class="section-intro">The long tail: apps, security tooling, data work, and experiments. Filter by domain.</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects by domain">
+          <button class="filter" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="security" aria-pressed="false">Security</button>
+          <button class="filter" data-filter="saas" aria-pressed="false">SaaS & Apps</button>
+          <button class="filter" data-filter="data" aria-pressed="false">Data</button>
+          <button class="filter" data-filter="experiment" aria-pressed="false">Experiments</button>
+        </div>
+
+        <div class="archive-grid reveal" id="archiveGrid">
+          <article class="mini" data-tags="saas">
+            <div class="m-top"><h4>FarmLedger</h4><span class="m-tag">SaaS</span></div>
+            <p>An offline-first farm-finance and livestock SaaS, tracking profitability, Schedule F tax data, herds, and equipment depreciation with local-to-cloud sync.</p>
+            <div class="m-tech">Flutter · Supabase · PowerSync · 37 DB tables</div>
+          </article>
+          <article class="mini" data-tags="security">
+            <div class="m-top"><h4>VulnCompare</h4><span class="m-tag">Security</span></div>
+            <p>Streamlit web tool comparing Chainguard vs. Docker Hardened Image CVE scans for data-driven procurement.</p>
+            <div class="m-tech">Python · Streamlit · Trivy · Docker</div>
+          </article>
+          <article class="mini" data-tags="data">
+            <div class="m-top"><h4>Geospatial Contact Mapping</h4><span class="m-tag">Data</span></div>
+            <p>Mapped thousands of location-based contacts from raw spreadsheets into accurate, field-ready interactive maps for an emergency-services contract.</p>
+            <div class="m-tech">Power BI · Google Earth Pro · Excel</div>
+          </article>
+          <article class="mini" data-tags="security">
+            <div class="m-top"><h4>Chainguard Hardened Images</h4><span class="m-tag">Security</span></div>
+            <p>Reproducible, minimal, CVE-free container base images with signed, deterministic builds.</p>
+            <div class="m-tech">apko · melange · cosign · Grype</div>
+          </article>
+          <article class="mini" data-tags="saas">
+            <div class="m-top"><h4>SignalOverNoise</h4><span class="m-tag">SaaS</span></div>
+            <p>Self-hosted paid Discourse community on a DigitalOcean droplet with a Stripe-wired founding-member model.</p>
+            <div class="m-tech">Discourse · Docker · DigitalOcean · Stripe</div>
+          </article>
+          <article class="mini" data-tags="experiment data">
+            <div class="m-top"><h4>Decision Memory</h4><span class="m-tag">Experiment</span></div>
+            <p>Password-gated web app letting nonprofit staff query institutional decisions with required citations and supersession chains.</p>
+            <div class="m-tech">Flask · Anthropic · Groq · JSON store</div>
+          </article>
+          <article class="mini" data-tags="experiment">
+            <div class="m-top"><h4>CLAWD</h4><span class="m-tag">Experiment</span></div>
+            <p>A personal Claude agent with a self-improving memory architecture and multi-platform messaging orchestration.</p>
+            <div class="m-tech">Python · Claude CLI · WhatsApp / Telegram / SMS</div>
+          </article>
+          <article class="mini" data-tags="experiment">
+            <div class="m-top"><h4>Age of Micah II</h4><span class="m-tag">Experiment</span></div>
+            <p>A browser RTS homage to Age of Empires III, 5,100 lines of dependency-free JS with a custom engine, BFS pathfinding, fog of war, and a self-aging AI.</p>
+            <div class="m-tech">Vanilla JS · HTML5 Canvas · WebAudio</div>
+          </article>
+          <article class="mini" data-tags="experiment">
+            <div class="m-top"><h4>AI Research Vault</h4><span class="m-tag">Experiment</span></div>
+            <p>A single-file interactive knowledge graph of 65 curated AI-research and policy articles with a D3 visualization.</p>
+            <div class="m-tech">HTML · D3.js · Embedded JSON</div>
+          </article>
+          <article class="mini" data-tags="saas">
+            <div class="m-top"><h4>SalonSync Variants</h4><span class="m-tag">SaaS</span></div>
+            <p>Four maintained branches of the salon platform: unlimited, design, maintenance, and shared-device kiosk builds.</p>
+            <div class="m-tech">Flutter · Firebase · multi-branch</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <span class="section-kicker" style="justify-content:center">Contact</span>
+          <h2>Let's build something defensible.</h2>
+          <p>Open to security-engineering, operations, and full-stack roles where building and defending are
+            the same job. The fastest way to reach me is email.</p>
+          <div class="contact-actions">
+            <a href="mailto:micahfalde@protonmail.com" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+              micahfalde@protonmail.com
+            </a>
+            <a href="https://github.com/micahfalde" class="btn btn-ghost" rel="noopener" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Micah Falde · Security Operations Engineer & Builder</span>
+      <span class="built">Built with vanilla HTML, CSS, and JS, plus Claude Code.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
