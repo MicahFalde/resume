@@ -16,7 +16,7 @@
        max-age=14400 with no filename fingerprinting, so without this a returning
        visitor pairs fresh HTML with a 4-hour-stale stylesheet and the page renders
        broken. -->
-  <link rel="stylesheet" href="styles.css?v=20260715" />
+  <link rel="stylesheet" href="styles.css?v=20260715b" />
 </head>
 <body>
   <div class="atmos" aria-hidden="true"></div>
@@ -210,6 +210,16 @@
               is the point.</p>
           </div>
           <aside class="notes">
+            <!-- AIDEV-NOTE: Duotoned from a greyscale studio original into the page's
+                 own palette, and feathered in CSS by masking the IMAGE's own pixels.
+                 A colour overlay would leave the photo at full opacity underneath and
+                 the join would show. The source backdrop is near-white (mean L 231);
+                 unfeathered it is a floodlight on #0b0907. Regenerate with the recipe
+                 in AGENTS.md if the crop ever changes. -->
+            <figure class="portrait">
+              <img src="img/micah.jpg?v=20260715b" width="900" height="1125"
+                   alt="Micah Falde" loading="lazy" decoding="async" />
+            </figure>
             <h4>How I work</h4>
             <ul>
               <li>Question the requirement before writing the code</li>
@@ -449,6 +459,6 @@
     <div class="sig" aria-hidden="true"><div class="sig-word">FALDE</div></div>
   </footer>
 
-  <script src="script.js?v=20260715" defer></script>
+  <script src="script.js?v=20260715b" defer></script>
 </body>
 </html>
