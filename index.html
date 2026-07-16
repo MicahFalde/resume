@@ -16,7 +16,7 @@
        max-age=14400 with no filename fingerprinting, so without this a returning
        visitor pairs fresh HTML with a 4-hour-stale stylesheet and the page renders
        broken. -->
-  <link rel="stylesheet" href="styles.css?v=20260715b" />
+  <link rel="stylesheet" href="styles.css?v=20260716a" />
 </head>
 <body>
   <div class="atmos" aria-hidden="true"></div>
@@ -52,10 +52,12 @@
         <p class="hero-line">An engineer who <em>defends</em>.</p>
 
         <p class="hero-tag">
-          I ship production software: a salon platform live on iPhone, Android and web, a voter-data
-          system, data pipelines for a 15,000-person health system. I also build the detections that
-          protect work like it. <strong>Building is what makes me a sharper defender, and defending is
-          what makes me a more careful engineer.</strong>
+          At Coterie I build the software my own security team runs on, like an autonomous AI analyst
+          that triages every alert. Engineering and defending are one job here, not two. Off the clock I
+          ship too: a salon platform live on iPhone, Android and web, a voter-data system, data pipelines
+          for a 15,000-person health system.
+          <strong>Building is what makes me a sharper defender, and defending is what makes me a more
+          careful engineer.</strong>
         </p>
 
         <div class="hero-acts">
@@ -68,12 +70,13 @@
 
         <!-- The fold is composed on type and real figures now; the ATT&CK console
              that used to sit here was cut. Numbers are real: years in tech counted
-             from the first tech role (Jun 2018), product count, and the single-year
-             case record. -->
+             from the first tech role (Jun 2018), product count, and vulnerabilities
+             remediated in the Coterie hardened-image migration (the 1,195 single-year
+             case record still lives in the About prose and the WeWatch role). -->
         <div class="hero-figs">
           <div class="fig"><b>8</b><span>years in tech</span></div>
           <div class="fig"><b>15+</b><span>products shipped</span></div>
-          <div class="fig"><b>1,195</b><span>cases resolved in a year, #1 by volume</span></div>
+          <div class="fig"><b>41,382</b><span>vulnerabilities remediated</span></div>
         </div>
       </div>
     </section>
@@ -255,22 +258,57 @@
         </div>
 
         <div class="roles">
-          <details class="role">
+          <!-- Featured role: full-width and open by default. Coterie is the
+               longest-held, current, primary role, so it leads the section
+               instead of sitting equal to a one-bullet internship. All copy is
+               genericised: no internal repo names, incident codenames, partner
+               names, victim/PII counts or attacker detail on a public page. -->
+          <details class="role role-feature" open>
             <summary>
               <span class="role-org">Coterie Insurance</span>
               <span class="role-title">Security Operations Engineer</span>
-              <span class="role-note">Cloud-first fintech · current</span>
+              <span class="role-note">Cloud-first fintech · current · primary role</span>
               <span class="role-more" aria-hidden="true"></span>
             </summary>
             <div class="role-body">
+              <p class="role-lead">The last few years here have turned into an engineering job as much as a
+                security one: I build the systems the SOC runs on. <strong>Three production systems, shipped
+                solo:</strong> an autonomous AI SOC analyst, a vulnerability-metrics platform and a
+                security-operations agent framework, each live in Azure for a few dollars a month, with
+                <strong>zero added headcount</strong>.</p>
               <ul>
-                <li><strong>Built the cloud SOC for a fintech startup from nothing</strong>, joining early and owning detection, response and reporting as the company scaled.</li>
-                <li>Own Sentinel end to end: analytic rules, threat-intel integration, automation. I build and tune detections alongside security architecture and engineering, and matured a recurring threat-hunting program. Cloud security posture management here <strong>cut alert noise by over 50%</strong>.</li>
-                <li>Built an executive reporting solution in Power BI, turning raw operational data into dashboards leadership uses to make decisions, and delivered regular threat briefings.</li>
-                <li>Wrote the operating procedures, playbooks and metrics reporting the team runs on, and automated Azure management with PowerShell.</li>
-                <li>Ran brand and reputation monitoring across the open and dark web with ZeroFox and Recorded Future, and partnered on application, Kubernetes and vulnerability-management security.</li>
+                <li><strong>Designed, built and deployed an autonomous AI SOC analyst</strong> on Azure
+                  Container Apps that triages <strong>every Sentinel incident, dozens a day, for pennies
+                  each</strong>, investigating with an LLM that drives live tools (arbitrary KQL, threat-intel
+                  lookups against millions of indicators, entity enrichment, false-positive history), then
+                  recommends a disposition to human analysts. Safety is enforced <strong>in code, not
+                  prompts</strong>: hard gates force-escalate on low confidence or high severity, and
+                  auto-close is allowed only for high-confidence, low-severity, non-exfiltration cases.
+                  Shipped with 181 unit tests and a real-LLM evaluation harness that fails specifically on
+                  the one dangerous miss, auto-closing a true threat.</li>
+                <li><strong>Drove a hardened-image migration end to end, eliminating 41,382 vulnerabilities
+                  org-wide.</strong> Ran the vendor evaluation, closed the deal and did the tenant SSO
+                  onboarding, then executed the migration personally when the rollout stalled with no owner:
+                  40+ repositories (ASP.NET, Node, Python, Go, R), many adding non-root hardening and CI
+                  cleanup.</li>
+                <li><strong>Built a vulnerability-metrics platform</strong> that computes what the scanner
+                  can't (MTTR, percent over SLA, aging and week-over-week trend across the cloud estate) by
+                  constructing the historical record the vendor discards, millions of finding-rows over daily
+                  snapshots, behind a self-serve leadership dashboard with SSO so the team owns its own data.</li>
+                <li><strong>Detection engineering.</strong> Built and validated KQL detection packs against
+                  live Sentinel data, tuned so a cloud-session-hijack correlation rule held <strong>zero false
+                  positives</strong> over a normal week, against roughly a hundred a day for naive
+                  single-signal rules. Found and fixed schema bugs during validation that would have failed at
+                  deploy, and shipped deployable Sentinel templates with a staged rollout.</li>
+                <li><strong>Invented and open-sourced the DOEM framework</strong>
+                  (Directive-Orchestration-Execution-Memory, MIT): a four-layer architecture that turns an AI coding agent into a
+                  self-improving security-operations partner, with 11 versioned releases, 9 specialised
+                  subagents and MITRE-mapped playbooks. It ships as <em>ClaudSecurity</em> above.</li>
+                <li><strong>The foundation underneath all of it:</strong> built the cloud SOC from nothing as
+                  an early hire, taking Sentinel end to end, executive reporting in Power BI, and the
+                  playbooks and metrics the team runs on, and <strong>cut alert noise by over 50%</strong>.</li>
               </ul>
-              <div class="role-tech">Microsoft Sentinel · Defender XDR · KQL · PowerShell · Power BI · Orca CSPM · ZeroFox · Recorded Future</div>
+              <div class="role-tech">Microsoft Sentinel · KQL · Defender XDR · Azure (Container Apps · Bicep IaC · Key Vault · Entra ID · managed identity) · Claude / Anthropic API · LangGraph · MCP · Python · PowerShell · GitHub Actions · Orca · Chainguard · Power BI · MITRE ATT&amp;CK · NIST 800-61r3</div>
             </div>
           </details>
 

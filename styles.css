@@ -452,6 +452,27 @@ section { padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
 .role:hover { background: var(--ink-2); border-color: var(--edge-lit); }
 .role[open] { background: var(--ink-2); border-color: var(--edge-lit); }
 
+/* Featured role: spans both columns and leads the section. Prominence comes
+   from width and the open state, not a new shape — same chamfer as every other
+   role. A quiet amber hairline on the left edge marks it as the primary role
+   without turning into an accent-bar card. */
+.role-feature {
+  grid-column: 1 / -1;
+  border-left: 2px solid var(--amber-lo);
+}
+.role-lead {
+  padding: 0 1.25rem;
+  margin: 0 0 1rem;
+  color: var(--bone-dim);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  max-width: 68ch;
+}
+/* The box is full width, but the bullets are long and detailed — cap the reading
+   measure so lines don't run to 120ch. Left-aligned under the lead paragraph. */
+.role-feature .role-body ul { max-width: 74ch; }
+.role-feature .role-body li { font-size: var(--step-0); }
+
 .role summary {
   /* clear the cut: the chamfer eats the top-right, so pad past it */
   padding: 1.15rem 2.2rem 1.15rem 1.25rem;
