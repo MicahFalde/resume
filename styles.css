@@ -262,6 +262,10 @@ a:hover { text-decoration-color: var(--amber); }
 }
 .hero-figs .fig b { font-size: var(--step-3); }
 .hero-figs .fig span { max-width: 18ch; }
+/* A worded figure ("Tens of thousands") instead of a numeral: step down the
+   size and cap the measure so it wraps to a tidy block whose height matches the
+   single-line numerals beside it, rather than running out as one long line. */
+.hero-figs .fig-phrase b { font-size: var(--step-2); line-height: 1.05; max-width: 8ch; }
 
 /* ==========================================================================
    Sections — deliberately varied openings. No kicker-over-H2 on every one.

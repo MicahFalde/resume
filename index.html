@@ -16,7 +16,7 @@
        max-age=14400 with no filename fingerprinting, so without this a returning
        visitor pairs fresh HTML with a 4-hour-stale stylesheet and the page renders
        broken. -->
-  <link rel="stylesheet" href="styles.css?v=20260716a" />
+  <link rel="stylesheet" href="styles.css?v=20260716b" />
 </head>
 <body>
   <div class="atmos" aria-hidden="true"></div>
@@ -69,14 +69,15 @@
         </div>
 
         <!-- The fold is composed on type and real figures now; the ATT&CK console
-             that used to sit here was cut. Numbers are real: years in tech counted
+             that used to sit here was cut. Figures are real: years in tech counted
              from the first tech role (Jun 2018), product count, and vulnerabilities
-             remediated in the Coterie hardened-image migration (the 1,195 single-year
-             case record still lives in the About prose and the WeWatch role). -->
+             remediated in the Coterie hardened-image migration. The vuln figure is
+             deliberately imprecise ("tens of thousands") so a public page doesn't
+             quantify the employer's historical exposure. -->
         <div class="hero-figs">
           <div class="fig"><b>8</b><span>years in tech</span></div>
           <div class="fig"><b>15+</b><span>products shipped</span></div>
-          <div class="fig"><b>41,382</b><span>vulnerabilities remediated</span></div>
+          <div class="fig fig-phrase"><b>Tens of thousands</b><span>vulnerabilities remediated</span></div>
         </div>
       </div>
     </section>
@@ -278,16 +279,16 @@
                 <strong>zero added headcount</strong>.</p>
               <ul>
                 <li><strong>Designed, built and deployed an autonomous AI SOC analyst</strong> on Azure
-                  Container Apps that triages <strong>every Sentinel incident, dozens a day, for pennies
-                  each</strong>, investigating with an LLM that drives live tools (arbitrary KQL, threat-intel
-                  lookups against millions of indicators, entity enrichment, false-positive history), then
+                  Container Apps that triages <strong>every Sentinel incident for pennies each</strong>,
+                  investigating with an LLM that drives live tools (arbitrary KQL, threat-intel lookups
+                  against millions of indicators, entity enrichment, false-positive history), then
                   recommends a disposition to human analysts. Safety is enforced <strong>in code, not
-                  prompts</strong>: hard gates force-escalate on low confidence or high severity, and
-                  auto-close is allowed only for high-confidence, low-severity, non-exfiltration cases.
-                  Shipped with 181 unit tests and a real-LLM evaluation harness that fails specifically on
-                  the one dangerous miss, auto-closing a true threat.</li>
-                <li><strong>Drove a hardened-image migration end to end, eliminating 41,382 vulnerabilities
-                  org-wide.</strong> Ran the vendor evaluation, closed the deal and did the tenant SSO
+                  prompts</strong>: deterministic gates decide what the model may act on at all and force
+                  human review on anything that doesn't clear them. Shipped with 181 unit tests and a
+                  real-LLM evaluation harness that fails specifically on the one dangerous miss, auto-closing
+                  a true threat.</li>
+                <li><strong>Drove a hardened-image migration end to end, eliminating tens of thousands of
+                  vulnerabilities org-wide.</strong> Ran the vendor evaluation, closed the deal and did the tenant SSO
                   onboarding, then executed the migration personally when the rollout stalled with no owner:
                   40+ repositories (ASP.NET, Node, Python, Go, R), many adding non-root hardening and CI
                   cleanup.</li>
@@ -296,10 +297,10 @@
                   constructing the historical record the vendor discards, millions of finding-rows over daily
                   snapshots, behind a self-serve leadership dashboard with SSO so the team owns its own data.</li>
                 <li><strong>Detection engineering.</strong> Built and validated KQL detection packs against
-                  live Sentinel data, tuned so a cloud-session-hijack correlation rule held <strong>zero false
-                  positives</strong> over a normal week, against roughly a hundred a day for naive
-                  single-signal rules. Found and fixed schema bugs during validation that would have failed at
-                  deploy, and shipped deployable Sentinel templates with a staged rollout.</li>
+                  live Sentinel data, tuned so a multi-signal correlation rule held <strong>zero false
+                  positives</strong> over a normal week where naive single-signal approaches drown analysts
+                  in noise. Found and fixed schema bugs during validation that would have failed at deploy,
+                  and shipped deployable Sentinel templates with a staged rollout.</li>
                 <li><strong>Invented and open-sourced the DOEM framework</strong>
                   (Directive-Orchestration-Execution-Memory, MIT): a four-layer architecture that turns an AI coding agent into a
                   self-improving security-operations partner, with 11 versioned releases, 9 specialised
